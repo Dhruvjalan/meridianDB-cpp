@@ -18,6 +18,18 @@ endif()
 add_executable(meridian cli/main.cpp)
 target_link_libraries(meridian PRIVATE meridian_engine)
 
+add_executable(meridian_server server/main.cpp)
+target_link_libraries(meridian_server PRIVATE meridian_engine)
+if(WIN32)
+    target_link_libraries(meridian_server PRIVATE ws2_32)
+endif()
+
+if(MSVC)
+    target_compile_options(meridian_server PRIVATE /W4 /permissive-)
+else()
+    target_compile_options(meridian_server PRIVATE -Wall -Wextra -Wpedantic -Wconversion -Wshadow)
+endif()
+
 if(BUILD_TESTING)
     add_executable(meridian_tests tests/test_meridian.cpp)
     target_link_libraries(meridian_tests PRIVATE meridian_engine)

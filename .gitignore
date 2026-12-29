@@ -1,2 +1,5 @@
 /build/
+/web/node_modules/
+/web/dist/
+/web/*.tsbuildinfo
 *.mdb
