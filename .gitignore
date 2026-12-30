@@ -3,3 +3,5 @@
 /web/dist/
 /web/*.tsbuildinfo
 *.mdb
+/data/raw/*.osm
+/data/*.mdb
