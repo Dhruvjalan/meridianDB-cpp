@@ -2,13 +2,12 @@
 /web/node_modules/
 /web/dist/
 /web/*.tsbuildinfo
+
 *.mdb
-/data/raw/*.osm
-/data/*.mdb
 *.env
 !.example.env
+
+/data/
+
 *.md
 !README.md
-/data/raw/
-/data/region.mdb
-
