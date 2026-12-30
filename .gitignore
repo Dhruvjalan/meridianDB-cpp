@@ -5,3 +5,10 @@
 *.mdb
 /data/raw/*.osm
 /data/*.mdb
+*.env
+!.example.env
+*.md
+!README.md
+/data/raw/
+/data/region.mdb
+
