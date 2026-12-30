@@ -7,7 +7,7 @@
 *.env
 !.example.env
 
-/data/
+/data/*
 
 *.md
 !README.md
